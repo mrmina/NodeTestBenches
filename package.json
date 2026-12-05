@@ -23,5 +23,10 @@
     "pino-pretty": "^3.6.1",
     "shellcheck": "^1.1.0",
     "supertest": "^4.0.2"
+  },
+  "overrides": {
+    "eslint@8.48.0": {
+      "cross-spawn": "7.1.0"
+    }
   }
 }
