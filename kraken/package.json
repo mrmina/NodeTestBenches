@@ -31,5 +31,10 @@
     "express-ejs-layouts": "^2.5.0",
     "kraken-js": "^2.3.0",
     "lodash": "^4.17.19"
+  },
+  "overrides": {
+    "execa@4.1.0": {
+      "cross-spawn": "7.1.0"
+    }
   }
 }
