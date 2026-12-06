@@ -36,5 +36,13 @@
     "mocha": "^11.7.1",
     "pem": "^1.14.4",
     "point-of-view": "^4.8.0"
+  },
+  "overrides": {
+    "anymatch@3.1.2": {
+      "picomatch": "2.3.2"
+    },
+    "micromatch@4.0.5": {
+      "picomatch": "2.3.2"
+    }
   }
 }
