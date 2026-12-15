@@ -40,5 +40,10 @@
     "newrelic": "^6.1.0",
     "pem": "^1.14.2",
     "sqlite3": "^5.0.0"
+  },
+  "overrides": {
+    "express": {
+      "body-parser": "2.4.0"
+    }
   }
 }
